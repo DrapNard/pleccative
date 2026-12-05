@@ -18,3 +18,4 @@ See [design decisions](docs/design-decisions.md). The accepted primary pleccativ
 - [Pleccative exponent rotations](docs/exponent-rotations.md): exact comparison of the swap, forward rotation and reverse control, multiplication-derived actions, root tables and limitations. `python3 experiments/check_exponent_rotations.py`; [results](experiments/exponent-rotation-results.txt).
 
 - Concrete equation comparison of both exponent conventions: `python3 -B experiments/compare_exponent_equations.py`; [results](experiments/exponent-equation-comparison-results.txt).
+- [Fractional powers](docs/fractional-powers.md): complete parity classification, equivalent reduced evaluation orders, principal projection alternatives, counterexamples to exponent composition and exact Python regression checks (`python3 -B experiments/check_fractional_powers.py`).

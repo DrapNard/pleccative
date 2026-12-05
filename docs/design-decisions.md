@@ -43,3 +43,7 @@ User prefers the cyclic rotation intuitively and explicitly requested exploratio
 ## D008 — Adopt forward cyclic pleccative exponent action (accepted 2026-12-05)
 
 The user explicitly approved the forward rotation as the primary model after the D006/D007 comparison. For an integer index T(n), n>0, use `F_n(x)=rho(L_n(x))`, with `rho: P -> N -> T -> P`, preserving magnitude and zero. For supported positive rational indices apply rho to the output set; roots are complete preimages using rho inverse. The swap remains a named experimental baseline, not the default. The original addition and multiplication tables remain unchanged. This decision ratifies the sign action only; other provisional exponent/domain conventions and unverified Lean proofs retain their existing status. No solver advantage or novelty is claimed. Rust remains deferred until the remaining theory decisions are settled.
+
+## D009 — Reduced fractional powers (research proposal, not ratified)
+
+The user prioritized fractional exponents. Retain D008's rotation and compare reduced rational root relations, principal projections and unreduced alternatives. The proposed primary relation keeps all solutions, with an exact parity classification and equivalent root-first evaluation for reduced nonzero fractions. See [fractional powers](fractional-powers.md). Zero/negative conventions remain provisional; Lean verification and Rust are deferred.

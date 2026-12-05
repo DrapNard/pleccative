@@ -1,0 +1,3 @@
+900 exact sign/parity, reduction and root-first checks passed (positive T indices checked).
+54 exact magnitude and equation checks passed.
+Counterexamples to unreduced representation, ordinary composition and naive T reciprocal inversion verified.
