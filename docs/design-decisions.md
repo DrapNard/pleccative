@@ -27,3 +27,7 @@ The user selected the symmetric tripod for further exploration and proposed PT=P
 ## D003 — Intrinsic metric calculus (research draft)
 
 Use the existing path-length metric to define limits and curve speed; use three one-sided outward derivatives for real-valued functions at the origin. Positive real scaling is distinct from cyclic pleccative multiplication. These are provisional modeling choices, not a change to D002. See [metric calculus](metric-calculus.md) for proofs and a Python regression suite. Do not infer classical derivative rules, general integration or novelty from these results. Rust and Lean verification remain deferred.
+
+## D004 — Explicit power trees and set-valued equations (research draft)
+
+Preserve D002 multiplication and D001 cancellation. Squares and cubes are unambiguous; higher powers are exposed as explicit trees or a declared left-fold convention, never silently reassociated. Roots are preimages, with unique cube roots; exponent zero and negative/fractional exponent conventions remain open. Use exact symbolic branch splitting for fully parenthesized one-variable addition/multiplication equations. These choices are provisional; see [powers and equations](powers-equations.md). Theory continues before Rust.

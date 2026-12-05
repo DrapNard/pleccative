@@ -1,0 +1,15 @@
+T power possible signs n=1..12: [['T'], ['N'], ['T'], ['N', 'P'], ['P', 'T'], ['N', 'P'], ['N', 'P', 'T'], ['N', 'P', 'T'], ['N', 'P', 'T'], ['N', 'P', 'T'], ['N', 'P', 'T'], ['N', 'P', 'T']]
+120 left-power checks passed
+('*', 'x', 'x') = ('P', 9) => zero: False radii: {'P': {3}, 'N': {3}, 'T': EmptySet}
+('*', 'x', 'x') = ('N', 9) => zero: False radii: {'P': EmptySet, 'N': EmptySet, 'T': {3}}
+('*', 'x', 'x') = ('T', 9) => zero: False radii: {'P': EmptySet, 'N': EmptySet, 'T': EmptySet}
+('*', ('*', 'x', 'x'), 'x') = ('T', 27) => zero: False radii: {'P': EmptySet, 'N': EmptySet, 'T': {3}}
+('+', ('*', 'x', 'x'), 'x') = ('0', 0) => zero: True radii: {'P': EmptySet, 'N': {1}, 'T': {1}}
+('+', ('P', 5), 'x') = ('P', 2) => zero: False radii: {'P': EmptySet, 'N': {3}, 'T': {3}}
+('*', ('P', 2), 'x') = ('P', 8) => zero: False radii: {'P': {4}, 'N': EmptySet, 'T': {4}}
+('*', ('0', 0), 'x') = ('0', 0) => zero: True radii: {'P': Interval.open(0, oo), 'N': Interval.open(0, oo), 'T': Interval.open(0, oo)}
+('*', ('P', 1), 'x') = x => zero: True radii: {'P': Interval.open(0, oo), 'N': Interval.open(0, oo), 'T': EmptySet}
+('+', ('*', 'x', 'x'), 'x') = ('P', 2) => zero: False radii: {'P': {1}, 'N': {2}, 'T': EmptySet}
+('+', ('*', 'x', 'x'), 'x') = ('N', 1/4) => zero: False radii: {'P': EmptySet, 'N': {1/2}, 'T': {1/2 + sqrt(2)/2}}
+('+', ('*', 'x', 'x'), 'x') = ('P', 1) => zero: False radii: {'P': {-1/2 + sqrt(5)/2}, 'N': {1/2 + sqrt(5)/2}, 'T': EmptySet}
+12 symbolic equations; 588 exact rational membership checks passed
