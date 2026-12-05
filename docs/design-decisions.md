@@ -39,3 +39,7 @@ Compare radial reciprocal, reduced-rational root relations and pleccative expone
 ## D006 — Compare swap and cyclic pleccative exponent actions (research, not ratified)
 
 User prefers the cyclic rotation intuitively and explicitly requested exploration of both. The forward rotation is the composition of multiplication by T(1) followed by multiplication by N(1); the swap is the T map alone. Preserve ordinary exponents, explicit power grouping, set-valued roots, and both named experimental actions. Recommend forward rotation for the symmetry goal, not for any demonstrated solver speedup. See [exponent rotations](exponent-rotations.md). Rust remains deferred.
+
+## D008 — Adopt forward cyclic pleccative exponent action (accepted 2026-12-05)
+
+The user explicitly approved the forward rotation as the primary model after the D006/D007 comparison. For an integer index T(n), n>0, use `F_n(x)=rho(L_n(x))`, with `rho: P -> N -> T -> P`, preserving magnitude and zero. For supported positive rational indices apply rho to the output set; roots are complete preimages using rho inverse. The swap remains a named experimental baseline, not the default. The original addition and multiplication tables remain unchanged. This decision ratifies the sign action only; other provisional exponent/domain conventions and unverified Lean proofs retain their existing status. No solver advantage or novelty is claimed. Rust remains deferred until the remaining theory decisions are settled.

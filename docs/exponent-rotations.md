@@ -1,5 +1,7 @@
 # D006 — Comparing pleccative exponent sign actions
 
+**Current decision (D008):** the forward rotation is accepted as the primary pleccative exponent action; the swap is retained for experimental comparison. The discussion below records the historical alternatives. See [design decisions](design-decisions.md#d008--adopt-forward-cyclic-pleccative-exponent-action-accepted-2026-12-05).
+
 2026-12-05. User prefers the cyclic idea intuitively but requested comparison of both. No final choice is ratified. Keep D001/D002 and the provisional left-fold, radial reciprocal and reduced-rational conventions in D004/D005. This document is a refinement of D005 B2/B3, not a replacement for ordinary powers.
 
 ## 1. Candidate definitions

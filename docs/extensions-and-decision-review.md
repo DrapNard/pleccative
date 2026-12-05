@@ -1,5 +1,7 @@
 # Extensions and decision review
 
+**D008 update:** B3 forward rotation is now the accepted primary sign action. B2 swap and its root examples below are historical comparison semantics, not the default. See [exponent rotations](exponent-rotations.md) for the adopted rule and root table. Other proposals remain provisional.
+
 Research draft D005, 2026-12-05. Retain the symmetric tripod and the user's cyclic multiplication D002. The candidates below are proposals for discussion, not ratified semantics. We favor complete solution sets, reversible transformations, compatibility with ordinary real magnitudes, explicit grouping and mathematically honest domain restrictions over totality at any cost.
 
 Write `P(r), N(r), T(r)` for the three signs at radius r>0, and O for zero. `L_n` denotes the explicitly left-associated n-factor power of D004. Recall that for odd n its sign is the original sign, while for even n it sends P,N to P and T to N. The full arbitrary-tree alternative is retained, but makes the set of outputs larger (all signs for T at n>=7). Do not silently replace one convention by the other.
