@@ -1,0 +1,7 @@
+Metric / separate Lipschitz triples: 2197
+Joint stability quadruples: 28561
+Square map checks: 13
+Geodesic pairs: 1089 ; exact one-sided speed scales: 11
+Weighted data sets: 2197 ; grid objective comparisons: 160381
+Example optimum and slopes: (('P', Fraction(1, 3)), {'P': Fraction(-2, 1), 'N': Fraction(10, 1), 'T': Fraction(14, 1)})
+Example optimum and slopes: (('0', Fraction(0, 1)), {'P': Fraction(2, 1), 'N': Fraction(2, 1), 'T': Fraction(2, 1)})

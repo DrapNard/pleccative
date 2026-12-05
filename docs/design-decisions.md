@@ -23,3 +23,7 @@ The user explicitly requested comparative exploration instead of selecting one c
 ## D002 — Tripod cancellation is primary; cyclic multiplication under study
 
 The user selected the symmetric tripod for further exploration and proposed PT=P, NT=T, TT=N for multiplication while retaining standard real signs. Assume commutativity, product magnitudes and absorbing zero provisionally. Compare against other tables rather than fixing an API. See [cyclic multiplication](cyclic-multiplication.md) for division, partial distributivity, exhaustive sign-table exploration, finite-state connections and geometry. Python is the reference experimentation tool; Rust implementation remains after the mathematical specification. Independent-coordinate models remain historical baselines.
+
+## D003 — Intrinsic metric calculus (research draft)
+
+Use the existing path-length metric to define limits and curve speed; use three one-sided outward derivatives for real-valued functions at the origin. Positive real scaling is distinct from cyclic pleccative multiplication. These are provisional modeling choices, not a change to D002. See [metric calculus](metric-calculus.md) for proofs and a Python regression suite. Do not infer classical derivative rules, general integration or novelty from these results. Rust and Lean verification remain deferred.

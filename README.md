@@ -9,3 +9,5 @@ See [design decisions](docs/design-decisions.md). No novel mathematical result o
 - [Recorded test results](experiments/results.txt).
 - [Cyclic multiplication research](docs/cyclic-multiplication.md): user-proposed table, exact properties, division, exhaustive alternatives and associative sign transformations.
 - `python3 experiments/check_multiplication.py`: exhaustive sign-table search and bounded exact regression checks; [results](experiments/multiplication-results.txt).
+- [Metric calculus](docs/metric-calculus.md): curves, limits, speed, directional derivatives, stability of arithmetic, square roots and explicit tripod optimization.
+- `python3 experiments/check_calculus.py`: exact rational regression checks; [results](experiments/calculus-results.txt).
