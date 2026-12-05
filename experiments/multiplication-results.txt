@@ -1,0 +1,36 @@
+User table (P,N,T): [('P', 'N', 'P'), ('N', 'P', 'T'), ('P', 'T', 'N')]
+Nonassociative ordered nonzero sign triples: 12 of 27
+Reversible / distributive rows: ['N', 'T']
+27 commutative tables; associative=[('P', 'N', 'P'), ('P', 'N', 'T'), ('N', 'P', 'P'), ('T', 'T', 'T')]; associative+unit=[('T', 'T', 'T')]; full division=[]
+64 commutative tables; associative=[('P', 'N', 'P'), ('P', 'N', 'T'), ('N', 'P', 'P'), ('T', 'T', 'T'), ('T', 'T', '0'), ('0', '0', 'T'), ('0', '0', '0')]; associative+unit=[('T', 'T', 'T'), ('T', 'T', '0')]; full division=[]
+Bounded exact integer checks: {'triples': 2197, 'assoc_fail': 768, 'dist_fail': 128, 'dist_fail_P': 128}
+Distinct sequential sign transformations: 27 of 27; rank counts: {1: 3, 2: 18, 3: 6}
+Longest shortest word: 5
+NNN <- PTPN
+NNP <- TPN
+NNT <- TPTN
+NPN <- PN
+NPP <- NP
+NPT <- N
+NTN <- PTN
+NTP <- TN
+NTT <- NPNTN
+PNN <- NPN
+PNP <- P
+PNT <- (identity)
+PPN <- TP
+PPP <- PTP
+PPT <- TPT
+PTN <- T
+PTP <- PT
+PTT <- NPNT
+TNN <- NPTN
+TNP <- NTN
+TNT <- PNTN
+TPN <- NT
+TPP <- NPT
+TPT <- PNT
+TTN <- TPNTN
+TTP <- TPNT
+TTT <- PTPNT
+Possible parenthesized T powers: {1: ['T'], 2: ['N'], 3: ['T'], 4: ['N', 'P'], 5: ['P', 'T'], 6: ['N', 'P'], 7: ['N', 'P', 'T'], 8: ['N', 'P', 'T'], 9: ['N', 'P', 'T'], 10: ['N', 'P', 'T'], 11: ['N', 'P', 'T'], 12: ['N', 'P', 'T']}

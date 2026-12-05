@@ -7,3 +7,5 @@ See [design decisions](docs/design-decisions.md). No novel mathematical result o
 - [Comparative mathematical specification](docs/cancellation-models.md): two candidate models, impossibility proofs, geometric interpretation and known algebraic baselines.
 - `python experiments/check_models.py`: bounded exact-integer regression checks (not formal proofs).
 - [Recorded test results](experiments/results.txt).
+- [Cyclic multiplication research](docs/cyclic-multiplication.md): user-proposed table, exact properties, division, exhaustive alternatives and associative sign transformations.
+- `python3 experiments/check_multiplication.py`: exhaustive sign-table search and bounded exact regression checks; [results](experiments/multiplication-results.txt).

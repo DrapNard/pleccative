@@ -19,3 +19,7 @@ An alternative model must change at least one of these requirements. No alternat
 ## D001 update — Explore both (accepted 2026-12-05)
 
 The user explicitly requested comparative exploration instead of selecting one cancellation rule now. [Cancellation models](cancellation-models.md) documents the symmetric tripod and an independent-coordinate alternative, with an optional absorbing-ray example. The selection of concrete alternative semantics is provisional and made for comparison, not ratified as a final specification. Rust implementation remains deferred pending mathematical design decisions.
+
+## D002 — Tripod cancellation is primary; cyclic multiplication under study
+
+The user selected the symmetric tripod for further exploration and proposed PT=P, NT=T, TT=N for multiplication while retaining standard real signs. Assume commutativity, product magnitudes and absorbing zero provisionally. Compare against other tables rather than fixing an API. See [cyclic multiplication](cyclic-multiplication.md) for division, partial distributivity, exhaustive sign-table exploration, finite-state connections and geometry. Python is the reference experimentation tool; Rust implementation remains after the mathematical specification. Independent-coordinate models remain historical baselines.
