@@ -45,3 +45,15 @@ Recommendation: forward rotation as the principal experimental candidate, swap a
 ## Reproduce
 
 `python3 experiments/check_exponent_rotations.py` (SymPy). See `experiments/exponent-rotation-results.txt`. Each of the three candidates has 248 exact power/root round trips, 256 addition/metric pairs and 420 rational reduction checks; 16 input points additionally check the multiplication-derived actions and periods. All six permutations are exhaustively tested for sign-multiplication automorphism status.
+
+## 5. Concrete equation comparison (D007)
+
+Write F(x)=F^pi_2(x), where the pleccative index is T(2). The following are complete solution sets, with O included in every row. Other entries denote nonzero solutions.
+
+| Equation | Swap | Forward rotation |
+|---|---|---|
+| F(x)=x | P(1), T(1) | N(1), T(1) |
+| F(x)+x=O | N(1) | P(1) |
+| F(x)=L_2(x) | P(r), N(r), any r>0 | none |
+
+Proof: every nonzero F(x) has radius r². The first two equations require r²=r, hence r=1, and respectively equal or distinct signs. The third equation already has equal radii and holds exactly when pi fixes the sign of L_2(x). L_2 has image signs P,N; swap fixes P, rotation fixes neither. O is checked directly. The last equation is a meaningful distinction: rotation keeps ordinary and pleccative-index squares distinct on every nonzero input, but swap deliberately preserves some classical behavior. Neither is universally superior for equations. Keep rotation as preferred experimental default (symmetry and distinction), swap as comparison; no final ratification or performance advantage. Run `python3 -B experiments/compare_exponent_equations.py` for exact bounded checks; results in `experiments/exponent-equation-comparison-results.txt`.
