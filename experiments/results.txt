@@ -1,0 +1,4 @@
+Tripod: 2197 ordered triples, 324 nonassociative triples; all assertions passed.
+Independent coefficients q=-1: 15625 ordered triples; all assertions passed.
+Independent coefficients q=0: 15625 ordered triples; all assertions passed.
+Independent coefficients q=1: 15625 ordered triples; all assertions passed.
