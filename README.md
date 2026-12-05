@@ -15,3 +15,4 @@ See [design decisions](docs/design-decisions.md). No novel mathematical result o
 - `python3 experiments/check_equations.py` (SymPy 1.14.0 tested): symbolic reference experiment; [results](experiments/equation-results.txt).
 - [Extensions and decision review](docs/extensions-and-decision-review.md): zero/negative/rational and pleccative exponents, indexed roots, functions, multivariable constraints, formal proof plan and recommended decisions.
 - `python3 experiments/check_extensions.py` (SymPy): [results](experiments/extensions-results.txt); exact system-graph generation, not a general CAD solver. [Lean sign-table draft](formal/SignTable.lean) is not yet compiled.
+- [Pleccative exponent rotations](docs/exponent-rotations.md): exact comparison of the swap, forward rotation and reverse control, multiplication-derived actions, root tables and limitations. `python3 experiments/check_exponent_rotations.py`; [results](experiments/exponent-rotation-results.txt).

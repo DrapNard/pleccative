@@ -1,0 +1,18 @@
+swap: 248 exact power/root round trips
+  256 exact addition and metric pair checks
+  square root counts (P,N,T): [2, 0, 1]
+  cube root signs (P,N,T): ['P', 'T', 'N']
+  420 exact rational-index reduction checks
+cycle: 248 exact power/root round trips
+  256 exact addition and metric pair checks
+  square root counts (P,N,T): [0, 2, 1]
+  cube root signs (P,N,T): ['T', 'P', 'N']
+  420 exact rational-index reduction checks
+reverse control: 248 exact power/root round trips
+  256 exact addition and metric pair checks
+  square root counts (P,N,T): [1, 0, 2]
+  cube root signs (P,N,T): ['N', 'T', 'P']
+  420 exact rational-index reduction checks
+16 exact checks of multiplication-derived actions and their periods
+All 6 sign permutations tested: identity alone preserves multiplication.
+All 3 candidates retain the same 0/1/2 root-count distribution, but on different target rays.

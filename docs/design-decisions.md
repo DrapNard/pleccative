@@ -35,3 +35,7 @@ Preserve D002 multiplication and D001 cancellation. Squares and cubes are unambi
 ## D005 — Exponent extensions and multivariable constraints (proposed, not accepted)
 
 Compare radial reciprocal, reduced-rational root relations and pleccative exponent output twist (T action) against alternatives. Preserve explicit parenthesization. Use tagged log magnitude and ordinary real trig plus explicit tripod curves; do not claim a global continuous exponential extension. Generalize equation translation to multiple variables by exact sign cases; full CAD solver deferred. Draft Lean sign proofs are unverified (toolchain absent). See [extensions and decision review](extensions-and-decision-review.md). Await discussion of conventions, not yet a fixed API. Rust remains deferred.
+
+## D006 — Compare swap and cyclic pleccative exponent actions (research, not ratified)
+
+User prefers the cyclic rotation intuitively and explicitly requested exploration of both. The forward rotation is the composition of multiplication by T(1) followed by multiplication by N(1); the swap is the T map alone. Preserve ordinary exponents, explicit power grouping, set-valued roots, and both named experimental actions. Recommend forward rotation for the symmetry goal, not for any demonstrated solver speedup. See [exponent rotations](exponent-rotations.md). Rust remains deferred.
