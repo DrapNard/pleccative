@@ -1,0 +1,7 @@
+400 exact inverse-relation round-trip cases passed
+6 sign permutations; 2 fix P; 1 nontrivial P-fixing involution
+2704 exact system-graph membership comparisons passed across 4 systems
+Nonfalse ray cases for x+y=0 and x*y=P(4):
+('P', 'T') Eq(x, y) & (x > 0) & (y > 0) & Eq(x*y, 4)
+('T', 'P') Eq(x, y) & (x > 0) & (y > 0) & Eq(x*y, 4)
+No general CAD solver implemented; graph construction only.

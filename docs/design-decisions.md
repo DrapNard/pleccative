@@ -31,3 +31,7 @@ Use the existing path-length metric to define limits and curve speed; use three 
 ## D004 — Explicit power trees and set-valued equations (research draft)
 
 Preserve D002 multiplication and D001 cancellation. Squares and cubes are unambiguous; higher powers are exposed as explicit trees or a declared left-fold convention, never silently reassociated. Roots are preimages, with unique cube roots; exponent zero and negative/fractional exponent conventions remain open. Use exact symbolic branch splitting for fully parenthesized one-variable addition/multiplication equations. These choices are provisional; see [powers and equations](powers-equations.md). Theory continues before Rust.
+
+## D005 — Exponent extensions and multivariable constraints (proposed, not accepted)
+
+Compare radial reciprocal, reduced-rational root relations and pleccative exponent output twist (T action) against alternatives. Preserve explicit parenthesization. Use tagged log magnitude and ordinary real trig plus explicit tripod curves; do not claim a global continuous exponential extension. Generalize equation translation to multiple variables by exact sign cases; full CAD solver deferred. Draft Lean sign proofs are unverified (toolchain absent). See [extensions and decision review](extensions-and-decision-review.md). Await discussion of conventions, not yet a fixed API. Rust remains deferred.

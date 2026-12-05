@@ -13,3 +13,5 @@ See [design decisions](docs/design-decisions.md). No novel mathematical result o
 - `python3 experiments/check_calculus.py`: exact rational regression checks; [results](experiments/calculus-results.txt).
 - [Powers, roots and equations](docs/powers-equations.md): square/cube roots, all parenthesizations, exact branch-wise polynomial solving and limitations.
 - `python3 experiments/check_equations.py` (SymPy 1.14.0 tested): symbolic reference experiment; [results](experiments/equation-results.txt).
+- [Extensions and decision review](docs/extensions-and-decision-review.md): zero/negative/rational and pleccative exponents, indexed roots, functions, multivariable constraints, formal proof plan and recommended decisions.
+- `python3 experiments/check_extensions.py` (SymPy): [results](experiments/extensions-results.txt); exact system-graph generation, not a general CAD solver. [Lean sign-table draft](formal/SignTable.lean) is not yet compiled.
