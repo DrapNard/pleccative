@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-labelledby="title">
+<title id="title">Pleccative — an experimental three-sign arithmetic</title>
+<defs><linearGradient id="bg"><stop stop-color="#16182d"/><stop offset="1" stop-color="#262043"/></linearGradient><radialGradient id="halo"><stop stop-color="#a78bfa" stop-opacity=".19"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a5b4fc" opacity=".13"/></pattern></defs>
+<rect width="1000" height="260" rx="22" fill="url(#bg)"/><rect width="1000" height="260" rx="22" fill="url(#dots)"/><circle cx="820" cy="130" r="140" fill="url(#halo)"/>
+<text x="56" y="66" fill="#b9b7da" font-family="monospace" font-size="14" letter-spacing="3">EXPERIMENTAL MATHEMATICS / 001</text>
+<text x="52" y="135" fill="#f5f2ff" font-family="system-ui,sans-serif" font-size="62" font-weight="700" letter-spacing="-2">Pleccative</text>
+<text x="57" y="175" fill="#c4c2dd" font-family="system-ui,sans-serif" font-size="21">Three signs. One origin. New rules to test.</text>
+<path d="M58 212H310" stroke="#7976a4" stroke-width="1"/><text x="325" y="217" fill="#b9b7da" font-family="monospace" font-size="13">SPECIFICATION FIRST</text>
+<g transform="translate(820 130)"><circle r="87" fill="none" stroke="#555170" stroke-dasharray="3 7"/><g stroke-width="10" stroke-linecap="round"><path d="M0 0V-69" stroke="#8edbd0"/><path d="M0 0L-60 35" stroke="#9bb4ff"/><path d="M0 0L60 35" stroke="#d3a6ff"/></g><circle r="11" fill="#f3efff"/><g font-family="monospace" font-weight="bold" font-size="23" text-anchor="middle"><text y="-87" fill="#8edbd0">+</text><text x="-78" y="52" fill="#9bb4ff">−</text><text x="78" y="52" fill="#d3a6ff">|</text><text x="12" y="28" fill="#c4c2dd" font-size="12">0</text></g></g>
+</svg>

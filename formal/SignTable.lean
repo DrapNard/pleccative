@@ -1,4 +1,4 @@
--- Draft, not checked in the current environment. No sorry or axioms.
+-- Finite sign-table proof draft. CI compilation required before claiming verification.
 inductive Sign where
   | p | n | t
   deriving DecidableEq, Repr
@@ -53,3 +53,32 @@ theorem no_unit (e : Sign) : ¬ (∀ a : Sign, smul e a = a) := by
   | t =>
     have hn : t ≠ n := by decide
     exact hn (h n)
+
+-- D008: the forward rotation is composition of the two involutions.
+def rotate : Sign → Sign
+  | p => n
+  | n => t
+  | t => p
+
+theorem rotate_is_composition (a : Sign) : rotate a = smul n (smul t a) := by
+  cases a <;> rfl
+
+theorem rotate_order_three (a : Sign) : rotate (rotate (rotate a)) = a := by
+  cases a <;> rfl
+
+theorem rotate_no_fixed_point (a : Sign) : rotate a ≠ a := by
+  cases a <;> decide
+
+def squareSign (a : Sign) : Sign := smul a a
+
+theorem square_positive_preimages (a : Sign) : squareSign a = p ↔ a = p ∨ a = n := by
+  cases a <;> decide
+
+theorem square_negative_preimage (a : Sign) : squareSign a = n ↔ a = t := by
+  cases a <;> decide
+
+theorem square_no_pleccative (a : Sign) : squareSign a ≠ t := by
+  cases a <;> decide
+
+theorem cube_sign (a : Sign) : smul (smul a a) a = a := by
+  cases a <;> rfl

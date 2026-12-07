@@ -1,0 +1,43 @@
+name: Verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lean:
+    name: Lean 4 finite sign proofs
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean toolchain
+        run: |
+          curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Check proofs
+        run: |
+          lean --version
+          lean -DwarningAsError=true formal/SignTable.lean
+          if grep -nE '^[[:space:]]*axiom\b|\b(sorry|admit)\b' formal/SignTable.lean | grep -vE '^[0-9]+:[[:space:]]*--'; then
+            echo 'Unproved placeholder or axiom detected.' >&2
+            exit 1
+          fi
+  python:
+    name: Python exact regression experiments
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Run all experiments
+        run: |
+          for script in experiments/check_*.py experiments/compare_exponent_equations.py; do
+            echo "::group::$script"
+            python -B "$script" || exit 1
+            echo '::endgroup::'
+          done
